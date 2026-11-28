@@ -1,0 +1,15 @@
+# {.unnumbered}
+
+*Introduction to SQL* is a short introduction to relational databases using SQLite.
+
+::: {.center}
+[download the databases](@databases)
+:::
+
+All of the material is available under an [open license](license/index.qmd),
+and contributions through our [repository](@repo) are welcome.
+All contributors are required to respect our [Code of Conduct](conduct/index.qmd).
+
+::: {.center}
+*start where you are &middot; use what you have &middot; help who you can*
+:::

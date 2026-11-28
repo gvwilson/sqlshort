@@ -1,0 +1,27 @@
+metadata-files:
+  - mccole/mccole.yml
+
+book:
+  title: "Introduction to SQL"
+  repo-url: https://github.com/gvwilson/sqlshort
+  chapters:
+    - index.qmd
+    - intro/index.qmd
+    - basic_select/index.qmd
+    - filter/index.qmd
+    - aggregate_group/index.qmd
+    - null/index.qmd
+    - join/index.qmd
+    - keys/index.qmd
+    - subquery/index.qmd
+    - modify/index.qmd
+    - conditional/index.qmd
+    - advanced/index.qmd
+    - practice/index.qmd
+  appendices:
+    - license/index.qmd
+    - conduct/index.qmd
+    - contributing/index.qmd
+    - bibliography/index.qmd
+    - glossary/index.qmd
+    - answers/index.qmd

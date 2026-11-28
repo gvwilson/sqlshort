@@ -1,0 +1,97 @@
+# Glossary
+
+<span id="one_to_many">1-to-many relation</span>
+:   A relationship between two tables in which each record from the first table
+    matches zero or more records from the second,
+    but each record from the second table matches exactly one record from the first.
+
+<span id="aggregation">aggregation</span>
+:   Combining several values to produce one.
+
+<span id="aggregation_func">aggregation function</span>
+:   A function used to produce one value from many,
+    such as maximum or addition.
+
+<span id="alias">alias</span>
+:   An alternate name used temporarily for a table or column.
+
+<span id="common_table_expression">common table expression</span> (CTE)
+:   A temporary table created at the start of a query,
+    usually to simplify writing the query.
+
+<span id="database">database</span>
+:   A collection of data that can be searched and retrieved.
+
+<span id="dbms">database management system</span> (DBMS)
+:   A program that manages a particular kind of database.
+
+<span id="expression">expression</span>
+:   A part of a program that produces a value, such as `1+2`.
+
+<span id="filter">filter</span>
+:   To select records based on whether they pass some Boolean test.
+
+<span id="foreign_key">foreign key</span>
+:   A value in one table that identifies a primary key in another table.
+
+<span id="group">group</span>
+:   A set of records that share a common property,
+    such as having the same value in a particular column.
+
+<span id="index">index</span>
+:   An auxiliary data structure that enables faster access to records.
+
+<span id="join">join</span>
+:   To combine records from two tables.
+
+<span id="join_table">join table</span>
+:   A table that exists solely to enable information from two tables to be connected.
+
+<span id="left_outer_join">left outer join</span>
+:   A join that is guaranteed to keep all rows from the first (left) table.
+    Columns from the right table are filled with actual values if available
+    or with null otherwise.
+
+<span id="many_to_many">many-to-many relation</span>
+:   A relationship between two tables in which each record from the first table
+    may match zero or more records from the second and vice versa.
+
+<span id="nosql">NoSQL database</span>
+:   Any database that doesn't use the relational model.
+
+<span id="null">null</span>
+:   A special value representing "not known".
+
+<span id="primary_key">primary key</span>
+:   A value or values in a database table that uniquely identifies each record in that table.
+
+<span id="query">query</span>
+:   A command to perform some operation in a database (typically data retrieval).
+
+<span id="rdbms">relational database management system</span> (RDBMS)
+:   A database management system that stores data in tables with columns and rows.
+
+<span id="statement">statement</span>
+:   A part of a program that doesn't produce a value.
+
+<span id="subquery">subquery</span>
+:   A query used within another query.
+
+<span id="table">table</span>
+:   A collection of related data in a database stored in columns and rows.
+
+<span id="temporary_table">temporary table</span>
+:   A table that is explicitly constructed in memory outside any particular query.
+
+<span id="ternary_logic">ternary logic</span>
+:   A logic based on three values: true, false, and "don't know" (represented as null).
+
+<span id="trigger">trigger</span>
+:   An action that runs automatically when something happens in a database,
+    typically insertion or deletion.
+
+<span id="view">view</span>
+:   A rearrangement of data in a database that is regenerated on demand.
+
+<span id="window_func">window function</span>
+:   A function that combines data from adjacent rows in a database query's result.
