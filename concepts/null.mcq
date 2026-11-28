@@ -1,0 +1,5 @@
+null -- produces itself in -> {arithmetic, comparison}
+null -- represents -> {"I don't know"}
+null -- is not -> {false, empty string, (un)equal to itself, zero}
+null -- ignored in -> aggregation
+null -- checked using -> {is null, is not null}

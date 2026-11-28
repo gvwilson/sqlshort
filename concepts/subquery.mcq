@@ -1,0 +1,6 @@
+CTE <- alternative to -> subquery
+{CTE, subquery} -- is a -> complete query
+CTE -- defines a -> temporary table
+{CTE, subquery} -- often used for -> negation
+subquery -- evaluated before -> outer query
+outer query -- uses result of -> subquery

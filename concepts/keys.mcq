@@ -1,0 +1,8 @@
+tables -- can have -> {primary key, foreign key}
+primary key -- is -> {unique, not null}
+foreign key -- refers to -> primary key
+{primary key, foreign key} -- used in -> join
+foreign key -- expresses -> {one-to-many, many-to-many}
+relationship -- can be -> {one-to-many, many-to-many}
+tables -- can be -> join tables
+join tables -- capture -> many-to-many

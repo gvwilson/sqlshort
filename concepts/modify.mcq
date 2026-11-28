@@ -1,0 +1,7 @@
+tables -- defined with -> {names, rows}
+rows -- can be -> {created, updated, deleted, copied to other tables}
+rows -- must have -> {names, types}
+types -- may be -> {integer, text, real, blob}
+rows -- may have -> constraint
+constraint -- may be -> {unique, primary key, autoincrement, not null}
+
