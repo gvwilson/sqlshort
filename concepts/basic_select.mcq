@@ -1,0 +1,5 @@
+select -- chooses -> {rows, columns}
+rows -- can be paged with -> {limit, offset}
+{rows, columns} -- from -> table
+columns -- specified by -> {names, calculations, * (for all)}
+table -> specified by -> name

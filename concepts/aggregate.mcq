@@ -1,0 +1,5 @@
+group by -- specifies -> columns
+group by <- usually used with -> aggregation
+aggregation -- specifies -> {column, function}
+column -- usually not one of -> columns
+function -- combines values from -> rows

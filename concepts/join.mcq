@@ -1,0 +1,5 @@
+join -- can be -> {left join, inner join, outer join}
+join -- usually uses -> condition
+condition -- selects rows of -> temporary table
+join -- combines rows from {left table, right table}
+{left table, right table} -- to create -> temporary table

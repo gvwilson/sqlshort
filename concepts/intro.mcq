@@ -1,0 +1,8 @@
+database -- contains -> information
+database -- managed by -> DBMS
+DBMS -- can be implemented as -> {library, server}
+database -- can be -> {NoSQL, relational}
+NoSQL -- manages -> something else
+information -- stored as -> {something else, tables}
+relational -- manages -> tables
+relational -- queried with -> SQL

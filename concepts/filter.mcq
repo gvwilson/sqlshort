@@ -1,0 +1,7 @@
+filter -- specifies -> condition
+condition -- must be -> Boolean
+condition -- evaluated for each -> rows
+filter -- does not modify -> columns
+filter -- keeps some -> rows
+rows -- from -> table
+table -- has -> columns
